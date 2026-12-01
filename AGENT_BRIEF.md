@@ -7,6 +7,24 @@ PLATFORM=web, a phone's browser where the site is already open.
 Goal: find bugs, crashes and confusing moments, and report them precisely and
 verifiably. Play the persona honestly (patience, skills, goal), but stay a tester.
 
+## The app: REPLANT
+An offline field app for oil palm replanting: estate managers and supervisors
+define blocks (plots) on a map, line them (lay out planting rows and points from
+GNSS positions), then plant, inspect and audit. French and English only.
+- No e-mail and no network account. First launch asks to "Set up this device":
+  create the estate manager with a name and a 6-digit PIN. Use PIN `246810` and
+  write down any other PIN you set. Later sign-ins are by PIN.
+- Some actions ask for an "Approver PIN": the estate manager's PIN approves.
+- This build is a DEMO build: GNSS positions are simulated, so you can capture
+  points without walking. Say so if a screen hides that it is simulated.
+- Map tiles come from the internet. Missing tiles on a slow network are expected;
+  the app must stay usable without them.
+- Main flow: create a block -> draw or import its boundary -> lining studio
+  (capture the two points of the first line, then generate the lines) -> look at
+  the points on the map -> planting / inspections / audit -> export (Settings).
+- Out of scope: real GNSS receivers, shapefile import from files you do not have,
+  sync to a server.
+
 ## Tools (only these)
 Android
 - See the screen: `python3 scripts/android/screen.py results/<persona> <NN>` (NN = 01, 02...).
@@ -42,11 +60,15 @@ Web (the site in the phone's browser)
 - Write everything under `results/<persona>/`. Nothing else.
 
 ## What to check (adapt to your app)
-1. First launch and onboarding until the main screen.
+1. First launch (device set-up, PIN) until the main screen. Is the app in your
+   persona's language (French for fr-* locales)? Report any English left over.
 2. The persona's goal (personas.json, `goal`).
 3. Layout on THIS device: cut text, buttons hidden by the keyboard, notch or home bar,
    large text sizes, dark mode contrast.
-4. Error and empty states: no network answer, empty lists, wrong input.
+4. Error and empty states: no network answer, empty lists, wrong input
+   (spacing, angles, block areas: zero, negative, huge, letters).
+   Map: does the map stay visible when a sheet or the keyboard is open?
+   Numbers shown (areas, distances, point counts): do they look plausible?
 5. Accessibility: when `screen.py` ends with an `accessibility check` line (controls with no
    name, touch targets under 48 dp / 44 pt), look at those controls on the screenshot. Report
    each kind once, with the screens where you saw it: minor, unless it stops a task.

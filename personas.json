@@ -292,6 +292,78 @@
     }
   },
   {
+    "id": "koffi",
+    "platform": "android",
+    "profile": "Field supervisor, 35, uses the app the manager set up for him. Reads French, careful, wants to know why a button does nothing.",
+    "goal": "As estate manager (PIN 246810) create a supervisor user named Koffi with PIN 135790, sign out, sign in as Koffi. Try to create a block, draw a boundary, approve the as-built and open the lining studio. Check every refused action says why, in French, and that a supervisor cannot approve with his own PIN.",
+    "locale": "fr-CI",
+    "geo": [
+      5.35,
+      -4.02
+    ],
+    "device": {
+      "name": "Small phone, Android 10, larger text",
+      "profile": "Nexus 5X",
+      "android_api": 29,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "aminata",
+    "platform": "android",
+    "profile": "Lining specialist, 29, has lined many blocks with ropes and pegs. Knows triangular planting at 9 m. Methodical, French.",
+    "goal": "Do the whole lining flow on one block: create it, draw its boundary on the map, approve the as-built with the approver PIN, open the lining studio, capture the two anchor points of the first line (P1 then P2, then try P2 before P1 on a second try), generate, check the numbers (points, density per ha), lock the plan and look at the points on the map. Report any step where the next action is not obvious or the map is hidden.",
+    "locale": "fr-CI",
+    "geo": [
+      5.47,
+      -3.2
+    ],
+    "device": {
+      "name": "Pixel 3a, Android 12",
+      "profile": "pixel_3a",
+      "android_api": 31,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "ibrahim",
+    "platform": "android",
+    "profile": "Planting team leader, 44, works outdoors in strong sun, prefers dark screens. French, not used to apps beyond WhatsApp.",
+    "goal": "Get one block to a locked lining plan (create, boundary, approve, studio, generate, lock), then go through Planting, an inspection and the Field audit tabs on that block, and finally export the plan from Settings. Report anything that is blocked, unclear, or not in French.",
+    "locale": "fr-CI",
+    "geo": [
+      6.13,
+      -5.95
+    ],
+    "device": {
+      "name": "Pixel 6, Android 13, dark",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "marie",
+    "platform": "android",
+    "profile": "Agronomist and auditor, 52, English speaker, deliberately tries wrong values to see if the app protects the data.",
+    "goal": "Create blocks with wrong inputs: empty code, duplicate code, zero, negative, huge and letter values for density, spacing and slope; a boundary of 2 points, a self-crossing boundary, an exclusion zone outside the block. Check each is refused with a clear message near the field and nothing wrong is saved. Then check the numbers shown (area, density) are plausible.",
+    "locale": "en-GB",
+    "geo": [
+      5.3,
+      -3.9
+    ],
+    "device": {
+      "name": "Pixel 5, Android 12, large text",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
+  },
+  {
     "id": "clara",
     "platform": "ios",
     "profile": "Designer, 34, notices every misaligned pixel, refuses location access.",

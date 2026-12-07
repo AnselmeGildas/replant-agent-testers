@@ -21,9 +21,12 @@ GNSS positions), then plant, inspect and audit. French and English only.
   the app must stay usable without them.
 - Main flow: create a block -> draw or import its boundary -> lining studio
   (capture the two points of the first line, then generate the lines) -> look at
-  the points on the map -> planting / inspections / audit -> export (Settings).
+  the points on the map -> planting / inspections / audit -> export (the
+  "Export plan" button on the block's card on Home, shown once its plan is locked).
 - Out of scope: real GNSS receivers, shapefile import from files you do not have,
   sync to a server.
+- Dark mode: the app stays light on purpose (field use in full sun). Do not report
+  the missing dark theme; do report contrast problems in the light theme.
 
 ## Tools (only these)
 Android
@@ -64,7 +67,7 @@ Web (the site in the phone's browser)
    persona's language (French for fr-* locales)? Report any English left over.
 2. The persona's goal (personas.json, `goal`).
 3. Layout on THIS device: cut text, buttons hidden by the keyboard, notch or home bar,
-   large text sizes, dark mode contrast.
+   large text sizes, contrast.
 4. Error and empty states: no network answer, empty lists, wrong input
    (spacing, angles, block areas: zero, negative, huge, letters).
    Map: does the map stay visible when a sheet or the keyboard is open?
